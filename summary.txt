@@ -1,0 +1,17 @@
+DATA REPORT SUMMARY
+==============================
+
+Total rows: 7
+Total columns: 4
+Columns: name, age, score, city
+
+Number Column Stats:
+             age      score
+count   6.000000   6.000000
+mean   28.333333  84.833333
+std     4.179314   6.524314
+min    23.000000  76.000000
+25%    25.750000  79.750000
+50%    28.500000  86.500000
+75%    29.750000  89.500000
+max    35.000000  92.000000

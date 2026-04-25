@@ -1,0 +1,9 @@
+name,age,score,city
+Alice,23,85,Sydney
+Bob,30,90,Melbourne
+Charlie,,78,Sydney
+Alice,23,85,Sydney
+David,25,,Brisbane
+Eve,28,92,Melbourne
+,35,88,Perth
+Frank,29,76,

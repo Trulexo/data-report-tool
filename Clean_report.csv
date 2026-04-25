@@ -1,0 +1,8 @@
+name,age,score,city
+Alice,23.0,85.0,Sydney
+Bob,30.0,90.0,Melbourne
+Charlie,,78.0,Sydney
+David,25.0,,Brisbane
+Eve,28.0,92.0,Melbourne
+,35.0,88.0,Perth
+Frank,29.0,76.0,

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Data Report Tool</title>
+    <style>
+        body {font-family: Arial, sans-serif; max-width: 600px; margin: 40px auto; padding: 0 20px;}
+        h1{ background: #185FA5; color: white; padding: 20px border-radius: 8px; }
+        .section { border: 1px solid #ddd; border-radius: 8px; padding: 20px; margin: 20px 0;  }
+        .btn{ width: 100%; padding: 12px; margin: 5px 0; border: none; border-radius: 6px; color:white; font-size: 15px; cursor: pointer; }
+        .btn-green { background: #4CAF50; }
+        .btn-blue { background: #2196F3; }
+        .btn-orange{ background: #FF9800; }
+    </style>
+</head>
+<body>
+   <h1>Automated Data Report Tool</h1>
+
+<div class="section">
+    <p><strong> Step 1 - Upload your CSV file</strong></p>
+    <form action="/report" method="POST" enctype="multipart/form-data">
+        <input type = "file" name = "file" accept=".csv" required>
+        <br><br>
+        <p><strong>Step - 2 Choose what to do</strong></p>
+        <button class="btn btn-green" name = "action" value ="full">Run full report</button>
+        <button class="btn btn-orange" name = "action" value = "summary">Just view the summary</button>
+    </form>
+</div>
+
+
+</body>
+</html>
